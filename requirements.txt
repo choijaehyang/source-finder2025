@@ -1,0 +1,7 @@
+streamlit>=1.34
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+requests>=2.31
+# 아래는 선택(깊은 의미 유사도) — 사용 시 주석 해제
+# sentence-transformers==2.2.2
